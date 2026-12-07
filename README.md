@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://i.imgur.com/IKO73px.mp4"
+  <img src="https://i.imgur.com/OFXxWFF.jpeg"
        width="100%"
        alt="WELCOME TO MY GITHUB">
 </div>
