@@ -1,11 +1,10 @@
 <div align="center">
-<div align="center">
 
-<h2>⚡ ARIYAN SIAM — LIVE CODING ⚡</h2>
+# 👑 ARIYAN SIAM
 
-<img src="./ariyan-siam-live-coding.gif"
-     width="100%"
-     alt="ARIYAN SIAM Live Coding Animation">
+### ⚡ CYBER SECURITY LEARNER ⚡
+
+<img src="./4038.gif" width="100%" alt="ARIYAN SIAM Hacker Terminal">
 
 </div>
 
