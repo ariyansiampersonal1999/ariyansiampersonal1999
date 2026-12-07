@@ -1,11 +1,7 @@
 <div align="center">
-
-# 👑 ARIYAN SIAM
-
-### ⚡ CYBER SECURITY LEARNER ⚡
-
-<img src="./4038.gif" width="100%" alt="ARIYAN SIAM Hacker Terminal">
-
+  <img src="https://i.imgur.com/IKO73px.mp4"
+       width="100%"
+       alt="WELCOME TO MY GITHUB">
 </div>
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&color=00FF41&center=true&vCenter=true&width=500&lines=Initializing+System...;Live+Coding+In+Progress...;Python+Developer;Ethical+Hacking+Learner;LEARN+%7C+BUILD+%7C+SECURE">
