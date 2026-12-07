@@ -1,5 +1,3 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=300&color=gradient&customColorList=12,20,24,30&text=ARIYAN%20SIAM&fontSize=75&fontColor=FFD700&animation=fadeIn&fontAlignY=40"/>
-
 <div align="center">
 
 <h1>👑 ARIYAN SIAM</h1>
@@ -13,10 +11,6 @@
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&color=00FF41&center=true&vCenter=true&width=500&lines=Initializing+System...;Live+Coding+In+Progress...;Python+Developer;Ethical+Hacking+Learner;LEARN+%7C+BUILD+%7C+SECURE">
 
 </div>
-
-<br>
-</div>
-
 <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=900&size=28&duration=2500&pause=1000&color=FFD700&center=true&vCenter=true&width=900&lines=👑+ELITE+PYTHON+DEVELOPER;🚀+AUTOMATION+SPECIALIST;🛡️+CYBER+SECURITY+LEARNER;⚡+TERMUX+POWER+USER;💎+BUILDING+THE+FUTURE+WITH+CODE"/>
 
 <br>
