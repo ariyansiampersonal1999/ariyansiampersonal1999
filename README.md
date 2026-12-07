@@ -1,12 +1,13 @@
 <div align="center">
+<div align="center">
 
-<h1>👑 ARIYAN SIAM</h1>
+<h2>⚡ ARIYAN SIAM — LIVE CODING ⚡</h2>
 
-<h3>⚡ CYBER SECURITY LEARNER ⚡</h3>
+<img src="./ariyan-siam-live-coding.gif"
+     width="100%"
+     alt="ARIYAN SIAM Live Coding Animation">
 
-<img src="./ariyan-siam-live-coding.gif" width="100%">
-
-<br>
+</div>
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&color=00FF41&center=true&vCenter=true&width=500&lines=Initializing+System...;Live+Coding+In+Progress...;Python+Developer;Ethical+Hacking+Learner;LEARN+%7C+BUILD+%7C+SECURE">
 
